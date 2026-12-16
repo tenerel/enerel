@@ -1,0 +1,27 @@
+<html>
+<body>
+    <h3>3t huvaagdah tsivruud</h3>
+
+  eyreg buhel too oruul
+    <input type="number" id="too">
+    <button onclick="e()">tooloh</button>
+    <p id="result"></p>
+    <script>
+        function e() {
+            let n = document.getElementById("too").value;
+            let count = 0;
+
+            for (let i = 0; i < n.length; i++) {
+                let digit = Number(n[i]);
+
+                if (digit % 3 == 0) {
+                    count++;
+                }
+            }
+
+            document.getElementById("result").innerHTML =
+                " " + count;
+        }
+    </script>
+</body>
+</html>

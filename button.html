@@ -1,0 +1,76 @@
+<html>
+    <head>
+<style>
+    button{
+        width: 150px;
+        height: 50px;
+        background-color:rgb(159, 54, 54);
+        color: white;
+    }
+    button:hover{
+        background-color: rgb(101, 0, 0);
+        color: rgb(189, 107, 107);
+    }
+     button2{
+        width: 150px;
+        height: 50px;
+        background-color: rgb(27, 97, 172);
+        color: white;
+    }
+    button2:hover{
+        background-color: rgb(8, 19, 49);
+        color: rgb(34, 95, 149);
+    }
+        button3{
+            width: 150px;
+            height: 50px;
+            background-color: rgb(4, 46, 4);
+            color: white;
+        }
+        button3:hover{
+            background-color: green;
+            color: rgb(52, 190, 52);
+        }
+        button4{
+            width: 150px;
+            height: 50px;
+            background-color: rgb(77, 15, 77);
+            color: white;
+        }
+        button4:hover{
+            background-color: rgb(162, 52, 162);
+            color: magenta;
+        }
+</style>
+    </head>
+    <body>
+        <button onclick="c()">Add</button>
+        <p id="k"></p>
+        <script>
+            function c(){
+document.getElementById("k").innerHTML="Нэмэх";
+            }
+        </script>
+        <button2 onclick="k()">Sub</button2>
+        <p id="c"></p>
+        <script>
+            function k(){
+                document.getElementById("k").innerHTML="Хасах";
+            }
+        </script>
+        <button3 onclick="j()">Divi</button3>
+        <p id="h"></p>
+        <script>
+            function j(){
+                document.getElementById("j").innerHTML="Хуваах";
+            }
+        </script>
+        <button4 onclick="e()">Multi</button4>
+        <p id="i"></p>
+        <script>
+            function e(){
+                document.getElementById("e").innerHTML="Үржих";
+            }
+        </script>
+    </body>
+</html>
